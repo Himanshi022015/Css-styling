@@ -1,0 +1,9 @@
+#heading{
+    color: rgb(237, 44, 147);
+    border : 5px solid;
+    padding:45px;
+    margin: 50 px;
+    box-shadow: 3px 6px 12px 3px rgb(0,0,0,0.5);
+    text-align: left;
+
+}
